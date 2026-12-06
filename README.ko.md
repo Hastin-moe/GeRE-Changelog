@@ -10,5 +10,6 @@
   - `2026-12-06` · `M3`: [융합 NVRTC CUDA 커널 · 960px 병렬 YuNet · Classic 13종 포맷 & 4줄 라이트테이블](milestones/2026-12-06_Win_W1.1_FusedCUDA_and_Classic_Film.md)
   - `2026-12-02` · `M2`: [Windows 11 + CUDA 기반 이식 및 Film CUDA 초판](milestones/2026-12-02_Win_W1_Foundation_and_CUDA_Film.md)
   - `2026-11-24 ~ 11-29` · `M1`: [Apple Silicon 이기종 엔진 · WebGL2 암실 · `Pre-A-GeRE-G2` 릴리스](milestones/2026-11_Week1_AppleSilicon_and_PreA_G2.md)
+  - `2026-11-10 ~ 11-22` · `M0`: [이전 세대 본류 `Photo-cull-RE`(`v1.2 – Pre-A`) 요약](milestones/2026-11-22_M0_Photo-cull-RE_Pre-A.md) · [상류 `CHANGELOG.md`](https://github.com/Hastin-moe/Photo-cull-RE/blob/main/CHANGELOG.md)
 
-- 패밀리 허브: [`GeRE-Studio`](https://github.com/Hastin-moe/GeRE-Studio) · [`GeRE-Studio-Win`](https://github.com/Hastin-moe/GeRE-Studio-Win) · [`GeRE-Film`](https://github.com/Hastin-moe/GeRE-Film) · [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)
+- 패밀리 허브: [`GeRE-Studio`](https://github.com/Hastin-moe/GeRE-Studio) · [`GeRE-Studio-Win`](https://github.com/Hastin-moe/GeRE-Studio-Win) · [`GeRE-Film`](https://github.com/Hastin-moe/GeRE-Film) · [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy) · 이전 세대 본류: [`Photo-cull-RE`](https://github.com/Hastin-moe/Photo-cull-RE)

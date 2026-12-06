@@ -10,5 +10,6 @@
   - `2026-12-06` · `M3`：[Windows 融合 NVRTC CUDA 核、Classic 13 畫幅與 4 條看片台](milestones/2026-12-06_Win_W1.1_FusedCUDA_and_Classic_Film.md)
   - `2026-12-02` · `M2`：[Windows 11 CUDA 移植底座與 Film CUDA 初版](milestones/2026-12-02_Win_W1_Foundation_and_CUDA_Film.md)
   - `2026-11-24 ～ 11-29` · `M1`：[Apple Silicon 異構架構與 `Pre-A-GeRE-G2` 雙 App 發佈](milestones/2026-11_Week1_AppleSilicon_and_PreA_G2.md)
+  - `2026-11-10 ～ 11-22` · `M0`：[前代主線 `Photo-cull-RE`（`v1.2 – Pre-A`）摘要](milestones/2026-11-22_M0_Photo-cull-RE_Pre-A.md) · [上游完整日誌](https://github.com/Hastin-moe/Photo-cull-RE/blob/main/CHANGELOG.md)
 
-- 家族主樞紐：[`GeRE-Studio`](https://github.com/Hastin-moe/GeRE-Studio) · [`GeRE-Studio-Win`](https://github.com/Hastin-moe/GeRE-Studio-Win) · [`GeRE-Film`](https://github.com/Hastin-moe/GeRE-Film) · [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)
+- 家族主樞紐：[`GeRE-Studio`](https://github.com/Hastin-moe/GeRE-Studio) · [`GeRE-Studio-Win`](https://github.com/Hastin-moe/GeRE-Studio-Win) · [`GeRE-Film`](https://github.com/Hastin-moe/GeRE-Film) · [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy) · 前代主線：[`Photo-cull-RE`](https://github.com/Hastin-moe/Photo-cull-RE)

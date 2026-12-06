@@ -11,5 +11,6 @@ This public documentation repository serves as the **official milestone changelo
   - `2026-12-06` · `M3` — [GeRE-Exact Fused NVRTC CUDA Export, 960px Concurrent CUDA YuNet, Classic 13 Film Formats & 4-Strip Light Table](milestones/2026-12-06_Win_W1.1_FusedCUDA_and_Classic_Film.md)
   - `2026-12-02` · `M2` — [Windows 11 + CUDA Foundation (`win_host_compat`, Edge WebView2) & Film CUDA Port](milestones/2026-12-02_Win_W1_Foundation_and_CUDA_Film.md)
   - `2026-11-24 – 11-29` · `M1` — [Apple Silicon Heterogeneous Engine (`S0–S3`), WebGL2 `RGBA16F` Darkroom, Pure Silver-Halide Film Lab & `Pre-A-GeRE-G2` Release](milestones/2026-11_Week1_AppleSilicon_and_PreA_G2.md)
+  - `2026-11-10 – 11-22` · `M0` — [Upstream Predecessor `Photo-cull-RE` (`v1.2 – Pre-A`) Summary](milestones/2026-11-22_M0_Photo-cull-RE_Pre-A.md) · [Upstream `CHANGELOG.md`](https://github.com/Hastin-moe/Photo-cull-RE/blob/main/CHANGELOG.md)
 
-- **Ecosystem Hubs**: [`GeRE-Studio`](https://github.com/Hastin-moe/GeRE-Studio) · [`GeRE-Studio-Win`](https://github.com/Hastin-moe/GeRE-Studio-Win) · [`GeRE-Film`](https://github.com/Hastin-moe/GeRE-Film) · [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy)
+- **Ecosystem Hubs**: [`GeRE-Studio`](https://github.com/Hastin-moe/GeRE-Studio) · [`GeRE-Studio-Win`](https://github.com/Hastin-moe/GeRE-Studio-Win) · [`GeRE-Film`](https://github.com/Hastin-moe/GeRE-Film) · [`GeRE-Film-Legacy`](https://github.com/Hastin-moe/GeRE-Film-Legacy) · **Predecessor**: [`Photo-cull-RE`](https://github.com/Hastin-moe/Photo-cull-RE)

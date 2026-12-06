@@ -4,6 +4,8 @@
 
 本文件按时间倒序汇总 **GeRE-Studio（macOS + Windows）** 与 **GeRE-Film（独立光谱胶片暗房）** 每一个重要工程节点的变更内容、实测验证指标与关联仓库。
 
+> **前代主线更新日志（`2026-11-22` 及更早，`v1.2 – Pre-A`）**：请直接查阅上游仓库 [`Hastin-moe/Photo-cull-RE`](https://github.com/Hastin-moe/Photo-cull-RE) 的 [**`Photo-cull-RE / CHANGELOG.md`**](https://github.com/Hastin-moe/Photo-cull-RE/blob/main/CHANGELOG.md) 与 [`RELEASE-Pre-A.md`](https://github.com/Hastin-moe/Photo-cull-RE/blob/main/docs/RELEASE-Pre-A.md)。
+
 ---
 
 ## [M4 · 2026-12-07] 家族架构统一重命名 & `GeRE-Film 2.0-alpha` 独立脱离自启动
@@ -65,3 +67,15 @@
 1. **Apple Silicon 异构引擎（`2026-11-24`）**：CPython 3.13 + MLX Metal + PyObjC 13，建立 `S0`（8GB M1）至 `S3`（Max/Ultra）四档硬件调度、`pthread` P/E QoS 与单端口统一网关，整卡选片较基线提速 **`2.17×–2.68×`**，索尼 α1 II 196×50MP `.ARW` 仅 **`9.07 s`**。
 2. **胶片极速预览与纯银盐三大升级（`2026-11-25 ～ 11-26`）**：`<10 ms` 1440P 嵌入快览、亮度引导保边 RAW 去彩噪 + 纯银盐无彩噪乳剂固定颗粒（50MP `.ARW` 彩噪 **`-68.2%`**）、`lensfun` GPU 网格缓存提速 `4.9×`、松下 `.RW2` 检视提速 `316×`、锁定当前测光与服务端 `/api/view/sync`。
 3. **五语国际化、DIT 增强与 `Pre-A-GeRE-G2` 双 App 发布（`2026-11-27 ～ 11-29`）**：上线 `zh-CN / zh-TW / en / ja / ko` 五语（1,114 键）、`DCIM` 100% 零写入保护、伴随视频 APFS `clonefile` 归档、WebGL2 `RGBA16F` 实时暗房（`~1.2 ms`、`sRGB Gamut Warning`），完成 `PhotocullGeRE.app` + 独立 GPLv3 `PhotoCullFilm.app` 双 App 聚合打包发布。
+
+---
+
+## [M0 · 2026-11-10 ～ 2026-11-22] 前代主线 `Photo-cull-RE`（v1.2 – Pre-A）
+
+- **上游关联仓库**：[`Hastin-moe/Photo-cull-RE`](https://github.com/Hastin-moe/Photo-cull-RE)
+- **上游原始日志**：[**`Photo-cull-RE / CHANGELOG.md`**](https://github.com/Hastin-moe/Photo-cull-RE/blob/main/CHANGELOG.md) · [`docs/RELEASE-Pre-A.md`](https://github.com/Hastin-moe/Photo-cull-RE/blob/main/docs/RELEASE-Pre-A.md)
+- **节点摘要档案**：[milestones/2026-11-22_M0_Photo-cull-RE_Pre-A.md](milestones/2026-11-22_M0_Photo-cull-RE_Pre-A.md)
+
+### 核心演进（GeRE 系列原点）
+1. **摄影筛选与编辑双程序底座（`v1.2 – v1.8-beta`）**：建立本地评分 + 多模型 AI 细评 + XMP 星级/色标 + RAW/JPEG 配对整理输出 + 徕卡/富士测光与四面体 3D LUT 编辑管线。
+2. **`Pre-A` 里程碑（`2026-11-10 ～ 2026-11-22`）**：推出「Let's start」启动界面、独立审片台（键盘快捷打分同步 XMP 与评语文档）、`AI<YYMMDD-HHMM>-<序号>` 统一编号、高速连拍每组 3–5 张入围、灰度发布与五语文档体系，并将胶片冲印拆分为独立插件（`1.0-beta`），直接承接进入 `M1`（GeRE 异构重构）。
